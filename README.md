@@ -9,6 +9,10 @@ Hands-on Cisco Packet Tracer labs completed during my CCNA training at Techlight
 - **Security:** Secure passwords and SSH, local and server-based AAA (TACACS+), extended ACLs, zone-based policy firewall
 - **Wireless:** Basic wireless network configuration
 
+## Featured Lab: OSPF, SSH, TACACS+, DHCP, NTP and Syslog
+
+![Network topology](images/ospf-ssh-tacacs-dhcp-ntp-syslog.png)
+
 ## Labs
 
 ### 01 Switching
