@@ -11,7 +11,7 @@ Hands-on Cisco Packet Tracer labs completed during my CCNA training at Techlight
 
 ## Featured Lab: OSPF, SSH, TACACS+, DHCP, NTP and Syslog
 
-![Network topology](images/ospf-ssh-tacacs-dhcp-ntp-syslog.png)
+![Network topology](images/enterprise network 2.png)
 
 ## Labs
 
