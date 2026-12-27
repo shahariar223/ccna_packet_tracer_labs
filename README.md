@@ -1,6 +1,6 @@
 # CCNA Packet Tracer Labs
 
-Hands-on Cisco Packet Tracer labs completed during my CCNA training at Techlight IT Institute. The labs cover switching, routing, IP services, and network security.
+Hands-on Cisco Packet Tracer labs completed during my CCNA training at Techlight IT Solution. The labs cover switching, routing, IP services, and network security.
 
 ## Skills Demonstrated
 - **Switching:** VLANs, inter-VLAN routing, EtherChannel (LACP and PAgP)
@@ -12,6 +12,29 @@ Hands-on Cisco Packet Tracer labs completed during my CCNA training at Techlight
 ## Featured Lab: OSPF, SSH, TACACS+, DHCP, NTP and Syslog
 
 ![Enterprise network topology](images/enterprise%20network%202.png)
+
+## Featured Lab: Multi-Area OSPF with EIGRP (GNS3)
+
+![Multi-area OSPF and EIGRP topology](gns3-multi-area-ospf-eigrp/topology.png)
+
+- Seven-router topology built in GNS3
+- Multi-area OSPF (Areas 0, 1, 2 and 3)
+- Virtual link to connect Area 3 to the backbone
+- EIGRP 10 domain with route redistribution
+
+[Open the project file](gns3-multi-area-ospf-eigrp/multi-area-ospf-eigrp.gns3)
+
+## Featured Lab: Two-Site Network with VLAN, OSPF and NAT
+
+![Two-site network topology](two-site-ospf-nat-vlan/OSPF%20VLAN%20NAT.png)
+
+- VLAN segmentation with 802.1Q trunking
+- EtherChannel (PAgP) and STP redundancy
+- Router-on-a-stick inter-VLAN routing
+- OSPF over a serial WAN link
+- NAT overload (PAT) for access to an external server
+
+[Open the lab file](two-site-ospf-nat-vlan/two-site-ospf-nat.pkt)
 
 ## Labs
 
@@ -54,17 +77,10 @@ Hands-on Cisco Packet Tracer labs completed during my CCNA training at Techlight
 |---|---|
 | Wireless configuration | [wireless.pkt](05-wireless/wireless.pkt) |
 
-## Featured Lab: Two-Site Network with VLAN, OSPF and NAT
-
-![Two-site network topology](two-site-ospf-nat-vlan/OSPF%20VLAN%20NAT.png)
-
-- VLAN segmentation with 802.1Q trunking
-- EtherChannel (PAgP) and STP redundancy
-- Router-on-a-stick inter-VLAN routing
-- OSPF over a serial WAN link
-- NAT overload (PAT) for access to an external server
-
-[Open the lab file](two-site-ospf-nat-vlan/two-site-ospf-nat.pkt)
+### 06 GNS3
+| Lab | File |
+|---|---|
+| Multi-area OSPF with EIGRP | [multi-area-ospf-eigrp.gns3](gns3-multi-area-ospf-eigrp/multi-area-ospf-eigrp.gns3) |
 
 ## How to Open
 1. Install [Cisco Packet Tracer](https://www.netacad.com/courses/packet-tracer) (free with a Cisco Networking Academy account).
