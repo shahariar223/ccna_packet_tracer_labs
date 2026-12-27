@@ -56,7 +56,7 @@ Hands-on Cisco Packet Tracer labs completed during my CCNA training at Techlight
 
 ## Featured Lab: Two-Site Network with VLAN, OSPF and NAT
 
-![Enterprise network topology](images/OSPF%20VLAN%20NAT.png)
+![Two-site network topology](two-site-ospf-nat-vlan/OSPF%20VLAN%20NAT.png)
 
 - VLAN segmentation with 802.1Q trunking
 - EtherChannel (PAgP) and STP redundancy
