@@ -35,6 +35,7 @@ Hands-on Cisco Packet Tracer labs completed during my CCNA training at Techlight
 | NAT static and dynamic | [nat-static-dynamic.pkt](03-ip-services/nat-static-dynamic.pkt) |
 | OSPF with NAT, ACL, and DHCP | [ospf-nat-acl-dhcp.pkt](03-ip-services/ospf-nat-acl-dhcp.pkt) |
 | Syslog and NTP | [syslog-ntp.pkt](03-ip-services/syslog-ntp.pkt) |
+| Two-site network with VLAN, OSPF and NAT | [two-site-ospf-nat.pkt](two-site-ospf-nat-vlan/two-site-ospf-nat.pkt) |
 
 ### 04 Security
 | Lab | File |
@@ -52,6 +53,18 @@ Hands-on Cisco Packet Tracer labs completed during my CCNA training at Techlight
 | Lab | File |
 |---|---|
 | Wireless configuration | [wireless.pkt](05-wireless/wireless.pkt) |
+
+## Featured Lab: Two-Site Network with VLAN, OSPF and NAT
+
+![Two-site network topology](images/two-site-network.png)
+
+- VLAN segmentation with 802.1Q trunking
+- EtherChannel (PAgP) and STP redundancy
+- Router-on-a-stick inter-VLAN routing
+- OSPF over a serial WAN link
+- NAT overload (PAT) for access to an external server
+
+[Open the lab file](two-site-ospf-nat-vlan/two-site-ospf-nat.pkt)
 
 ## How to Open
 1. Install [Cisco Packet Tracer](https://www.netacad.com/courses/packet-tracer) (free with a Cisco Networking Academy account).
