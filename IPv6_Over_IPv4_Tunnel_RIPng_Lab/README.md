@@ -26,8 +26,5 @@ routes over the tunnel.
 `show ipv6 interface brief`, `show ipv6 route rip`,
 `show interfaces tunnel 0`, ping from Laptop2 to Laptop3
 
-## IPv6 Lab
-[IPv6-over-IPv4 Tunneling with RIPng](ipv6-over-ipv4-tunnel-ripng/)
-
 ## How to Open
 Download the .pkt file and open it in Cisco Packet Tracer.
