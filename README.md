@@ -1,19 +1,58 @@
-# CCNA Packet Tracer Labs
+# CCNA Networking Labs: Cisco Packet Tracer and GNS3
 
-Hands-on Cisco Packet Tracer labs completed during my CCNA training at Techlight IT Institute. The labs cover switching, routing, IP services, and network security.
+A collection of hands-on networking labs built during my CCNA training at **Techlight IT Solution**, which I have now completed. The labs cover switching, routing, IP services, network security and wireless. Alongside the simulators, I have also practised on physical Cisco routers.
 
-## Skills Demonstrated
-- **Switching:** VLANs, inter-VLAN routing, EtherChannel (LACP and PAgP)
-- **Routing:** Static routing, OSPF, OSPF authentication
-- **IP Services:** NAT (static and dynamic), DHCP, NTP, Syslog
-- **Security:** Secure passwords and SSH, local and server-based AAA (TACACS+), extended ACLs, zone-based policy firewall
-- **Wireless:** Basic wireless network configuration
+## Contents
+- [Technical Skills](#technical-skills)
+- [Featured Labs](#featured-labs)
+- [Lab Index](#lab-index)
+- [How to Open](#how-to-open)
+- [Author](#author)
 
-## Featured Lab: OSPF, SSH, TACACS+, DHCP, NTP and Syslog
+## Technical Skills
+
+| Area | Topics |
+|---|---|
+| **Fundamentals** | OSI model, IPv4 and IPv6 addressing, subnetting, VLSM, classful and classless addressing |
+| **Switching** | VLANs, 802.1Q trunking, inter-VLAN routing, STP, EtherChannel (LACP and PAgP) |
+| **Routing** | Static routing, RIP, OSPF (multi-area, authentication, virtual link), EIGRP, route redistribution |
+| **IP Services** | NAT and PAT, DHCP, NTP, Syslog |
+| **Security** | Secure passwords, SSH, local and server-based AAA (TACACS+), ACLs, zone-based policy firewall |
+| **Wireless** | Basic wireless network configuration |
+| **Tools and Hardware** | Cisco Packet Tracer, GNS3, Cisco IOS CLI, physical Cisco routers |
+
+## Featured Labs
+
+### 1. Enterprise Network: OSPF, SSH, TACACS+, DHCP, NTP and Syslog
 
 ![Enterprise network topology](images/enterprise%20network%202.png)
 
-## Labs
+[Open the lab file](04-security/ospf-ssh-tacacs-dhcp-ntp-syslog.pkt)
+
+### 2. Multi-Area OSPF with EIGRP (GNS3)
+
+![Multi-area OSPF and EIGRP topology](gns3-multi-area-ospf-eigrp/topology.png)
+
+- Seven-router topology built in GNS3
+- Multi-area OSPF (Areas 0, 1, 2 and 3)
+- Virtual link connecting Area 3 to the backbone
+- EIGRP 10 domain with route redistribution
+
+[Open the project file](gns3-multi-area-ospf-eigrp/multi-area-ospf-eigrp.gns3)
+
+### 3. Two-Site Network with VLAN, OSPF and NAT
+
+![Two-site network topology](two-site-ospf-nat-vlan/OSPF%20VLAN%20NAT.png)
+
+- VLAN segmentation with 802.1Q trunking
+- EtherChannel (PAgP) and STP redundancy
+- Router-on-a-stick inter-VLAN routing
+- OSPF over a serial WAN link
+- NAT overload (PAT) for access to an external server
+
+[Open the lab file](two-site-ospf-nat-vlan/two-site-ospf-nat.pkt)
+
+## Lab Index
 
 ### 01 Switching
 | Lab | File |
@@ -33,7 +72,7 @@ Hands-on Cisco Packet Tracer labs completed during my CCNA training at Techlight
 | Lab | File |
 |---|---|
 | NAT static and dynamic | [nat-static-dynamic.pkt](03-ip-services/nat-static-dynamic.pkt) |
-| OSPF with NAT, ACL, and DHCP | [ospf-nat-acl-dhcp.pkt](03-ip-services/ospf-nat-acl-dhcp.pkt) |
+| OSPF with NAT, ACL and DHCP | [ospf-nat-acl-dhcp.pkt](03-ip-services/ospf-nat-acl-dhcp.pkt) |
 | Syslog and NTP | [syslog-ntp.pkt](03-ip-services/syslog-ntp.pkt) |
 | Two-site network with VLAN, OSPF and NAT | [two-site-ospf-nat.pkt](two-site-ospf-nat-vlan/two-site-ospf-nat.pkt) |
 
@@ -47,31 +86,33 @@ Hands-on Cisco Packet Tracer labs completed during my CCNA training at Techlight
 | Extended ACLs, scenario 2 | [extended-acl-scenario-2.pkt](04-security/extended-acl-scenario-2.pkt) |
 | Zone-based policy firewall | [zone-based-firewall.pkt](04-security/zone-based-firewall.pkt) |
 | Zone ACL with VLANs | [zone-acl-vlan.pkt](04-security/zone-acl-vlan.pkt) |
-| OSPF with SSH, TACACS+, DHCP, NTP, Syslog | [ospf-ssh-tacacs-dhcp-ntp-syslog.pkt](04-security/ospf-ssh-tacacs-dhcp-ntp-syslog.pkt) |
+| OSPF with SSH, TACACS+, DHCP, NTP and Syslog | [ospf-ssh-tacacs-dhcp-ntp-syslog.pkt](04-security/ospf-ssh-tacacs-dhcp-ntp-syslog.pkt) |
 
 ### 05 Wireless
 | Lab | File |
 |---|---|
 | Wireless configuration | [wireless.pkt](05-wireless/wireless.pkt) |
 
-## Featured Lab: Two-Site Network with VLAN, OSPF and NAT
-
-![Two-site network topology](two-site-ospf-nat-vlan/OSPF%20VLAN%20NAT.png)
-
-- VLAN segmentation with 802.1Q trunking
-- EtherChannel (PAgP) and STP redundancy
-- Router-on-a-stick inter-VLAN routing
-- OSPF over a serial WAN link
-- NAT overload (PAT) for access to an external server
-
-[Open the lab file](two-site-ospf-nat-vlan/two-site-ospf-nat.pkt)
+### 06 GNS3
+| Lab | File |
+|---|---|
+| Multi-area OSPF with EIGRP | [multi-area-ospf-eigrp.gns3](gns3-multi-area-ospf-eigrp/multi-area-ospf-eigrp.gns3) |
 
 ## How to Open
+
+**Packet Tracer labs (`.pkt`)**
 1. Install [Cisco Packet Tracer](https://www.netacad.com/courses/packet-tracer) (free with a Cisco Networking Academy account).
 2. Download a `.pkt` file from this repository.
-3. Open it in Packet Tracer and use the CLI on each device to inspect the configuration.
+3. Open it and use the CLI on each device to inspect the configuration.
+
+**GNS3 lab (`.gns3`)**
+1. Install GNS3.
+2. Add your own licensed Cisco IOS image (images are not included in this repository).
+3. Open the project file and start all devices.
 
 ## Author
+
 **Md. Shahariar Sultan**  
-Network Administration and Cybersecurity | CCNA trained | CRTA certified  
-[LinkedIn](https://linkedin.com/in/shahariarsultan) · shahariarsultan321@gmail.com
+Network Administration and Cybersecurity | CCNA trained | CRTA certified
+
+[LinkedIn](https://linkedin.com/in/shahariarsultan) · [shahariarsultan321@gmail.com](mailto:shahariarsultan321@gmail.com)
