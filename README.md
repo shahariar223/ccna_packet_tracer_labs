@@ -15,7 +15,7 @@ A collection of hands-on networking labs built during my CCNA training at **Tech
 |---|---|
 | **Fundamentals** | OSI model, IPv4 and IPv6 addressing, subnetting, VLSM, classful and classless addressing |
 | **Switching** | VLANs, 802.1Q trunking, inter-VLAN routing, STP, EtherChannel (LACP and PAgP) |
-| **Routing** | Static routing, RIP, OSPF (multi-area, authentication, virtual link), EIGRP, route redistribution |
+| **Routing** | Static routing, RIP, RIPng, OSPF (multi-area, authentication, virtual link), EIGRP, route redistribution, IPv6-over-IPv4 tunneling |
 | **IP Services** | NAT and PAT, DHCP, NTP, Syslog |
 | **Security** | Secure passwords, SSH, local and server-based AAA (TACACS+), ACLs, zone-based policy firewall |
 | **Wireless** | Basic wireless network configuration |
@@ -52,6 +52,16 @@ A collection of hands-on networking labs built during my CCNA training at **Tech
 
 [Open the lab file](two-site-ospf-nat-vlan/two-site-ospf-nat.pkt)
 
+### 4. IPv6-over-IPv4 Tunneling with RIPng
+
+![IPv6 over IPv4 tunnel topology](IPv6_Over_IPv4_Tunnel_RIPng_Lab/topology.png)
+
+- Static IPv6 addressing on two LANs
+- IPv6-over-IPv4 tunnel across an IPv4 network
+- RIPng routing over the tunnel
+
+[Open the lab folder](IPv6_Over_IPv4_Tunnel_RIPng_Lab/)
+
 ## Lab Index
 
 ### 01 Switching
@@ -67,6 +77,7 @@ A collection of hands-on networking labs built during my CCNA training at **Tech
 | Static routing | [static-routing.pkt](02-routing/static-routing.pkt) |
 | OSPF configuration | [ospf-basic.pkt](02-routing/ospf-basic.pkt) |
 | OSPF authentication | [ospf-authentication.pkt](02-routing/ospf-authentication.pkt) |
+| IPv6-over-IPv4 tunneling with RIPng | [Lab folder](IPv6_Over_IPv4_Tunnel_RIPng_Lab/) |
 
 ### 03 IP Services
 | Lab | File |
